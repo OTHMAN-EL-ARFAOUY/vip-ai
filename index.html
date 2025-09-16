@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Showcase Gallery</title>
+  <meta name="description" content="3-card product gallery with hover effects, theme toggle, and smooth animations.">
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="preconnect" href="https://picsum.photos" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header reveal">
+    <h1 class="site-title">Product Showcase</h1>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+      <span class="icon icon-sun" aria-hidden="true">☀️</span>
+      <span class="icon icon-moon" aria-hidden="true">🌙</span>
+      <span class="toggle-label">Theme</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="gallery" aria-label="Product gallery">
+      <article class="card reveal">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/product1/800/600" alt="Sleek wireless headphones in matte black">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Aero Wireless Headphones</h2>
+          <p class="card-text">Immersive sound, active noise cancellation, and 40-hour battery life.</p>
+          <div class="card-actions">
+            <button class="btn primary" type="button">Buy Now</button>
+            <button class="btn" type="button">Learn More</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/product2/800/600" alt="Smartwatch with edge-to-edge display on a woven band">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Pulse Smartwatch</h2>
+          <p class="card-text">Health insights, GPS tracking, and 7-day battery in a sleek design.</p>
+          <div class="card-actions">
+            <button class="btn primary" type="button">Buy Now</button>
+            <button class="btn" type="button">Learn More</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/product3/800/600" alt="Minimalist portable speaker on a wooden desk">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Wave Mini Speaker</h2>
+          <p class="card-text">Rich bass, pocketable size, and IPX7 water resistance for everywhere.</p>
+          <div class="card-actions">
+            <button class="btn primary" type="button">Buy Now</button>
+            <button class="btn" type="button">Learn More</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <noscript>
+    JavaScript is disabled. Theme toggle and animations are unavailable, but content remains accessible.
+  </noscript>
+
+  <script src="script.js" defer></script>
+  
+</body>
+</html>
+
+
